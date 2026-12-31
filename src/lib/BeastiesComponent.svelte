@@ -20,8 +20,8 @@
     const timeLeft = countdownDate - now
 
     if (timeLeft <= 0) {
-      countdownText = 'Submissions are now closed! Stay tuned for voting soon!'
-      // countdownText = 'Voting has closed! Stay tuned for the Awards Show!'
+      // countdownText = 'Submissions are now closed! Stay tuned for voting soon!'
+      countdownText = 'Voting has closed! Stay tuned for the Awards Show!'
       // countdownText = "Thank you for being there! We'll see you next year!"
       submitVisible = timeLeft > 0
       headerVisible = false
@@ -43,7 +43,7 @@
   }
 
   onMount(() => {
-    countdownDate = new Date('December 16, 2026 00:00:00 UTC').getTime()
+    countdownDate = new Date('January 15, 2027 00:00:00 UTC').getTime()
     updateCountdown()
 
     const countdownInterval = setInterval(() => {
@@ -65,23 +65,33 @@
     <div class="right-side-beasties-banner">
       <h1>Beasties are Coming</h1>
       <p class="BeastiesTimerContainer" id="BeastiesTimer">
+        {#if headerVisible}
+          <div class="header">Voting is Now Open!</div>
+        {/if}
         {#if tlVisible}
-          Time left to submit maps:&nbsp;
+          <!--
+          <span class="tl">Time left to submit maps:&nbsp;</span>
+          -->
+          <span class="tl">Time left to vote: </span>
         {/if}
         <span id="countdown">{countdownText}</span>
       </p>
 
+      <!-- Bring back during submission period
       {#if tlVisible}
         <i style="margin-top: 0.25rem;">*Map eligibility cutoff: November 30, 2026</i>
       {/if}
+      -->
 
       <div class="cta-row">
         <div class="submit {submitVisible ? '' : 'hidden'}">
           <a href="https://mappingawards.saeraphinx.dev/" target="_blank" class="button-link"
-            >Submit Maps</a
+            >Vote!</a
           >
         </div>
-        <a href="/the-beastsaber-mapping-awards" rel="external" class="text-link">Learn More</a>
+        <a href="/posts/the-beasties-2026-nominees" rel="external" class="text-link"
+          >2026 Nominees</a
+        >
         <span class="separater"> | </span>
         <a
           href="https://fancy-heath-653.notion.site/2026-The-Beasties-984c696bffca82388e3e019451afd837"
@@ -142,7 +152,14 @@
   .BeastiesTimerContainer {
     font-size: 1.2rem;
     font-weight: bold;
+  }
+
+  .header {
     color: #e95d4e;
+    font-size: 1.5rem;
+    @media (max-width: 730px) {
+      font-size: 1.25rem;
+    }
   }
 
   .left-side-beasties-banner {

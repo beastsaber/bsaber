@@ -4,7 +4,7 @@ section: speciality
 category: event
 postEventType: awards
 publish: 2024-02-01T00:00:00.000Z
-lastUpdated: 2026-10-07T15:00:00.000Z
+lastUpdated: 2027-01-01T00:00:00.000Z
 homepageText: The BeastSaber Mapping Awards dig deep into mapping theory and
   practices to highlight the maps that have incredible representation, emphasis,
   and flow to truly capture the feel of the song.
@@ -24,23 +24,27 @@ linkToSpecialtyPage: /the-beastsaber-mapping-awards
 <br />
 
 <div class="cta">
-  <h3 id="cta-message">Submissions are currently open!</h3>
+  <h3 id="cta-message">Voting is currently open!</h3>
   <div class="buttons" id="buttons-container">
-    <a class="btn" href="https://mappingawards.saeraphinx.dev/" target="_blank">CLICK HERE TO SUBMIT MAPS! 🏆</a>
+    <a class="btn" href="https://mappingawards.saeraphinx.dev/">CLICK HERE TO VOTE!</a>
   </div>
+
+\* **Check out the 2026 Nominees [here](/posts/the-beasties-2026-nominees)**
+
+\* **Voting closes:** January 15, 2027 00:00 UTC
 
 \* **Map Eligibility Period:** December 1, 2025 at 00:00 UTC to November 30, 2026 at 23:59 UTC
 
-\* **Submissions Close:** December 14, 2026
+\* **Submissions Closed:** December 14, 2026
 
 </div>
 
 <script>
-const closeDate = new Date('December 15, 2026 00:00:00 UTC').getTime();
+const closeDate = new Date('January 15, 2027 00:00:00 UTC').getTime();
 const now = new Date().getTime();
 
 if (now >= closeDate) {
-  document.getElementById("cta-message").innerText = "Submissions are now closed! Stay tuned for voting soon!";
+  document.getElementById("cta-message").innerText = "Voting is now closed! Stay tuned for information on the awards show!";
   document.getElementById("buttons-container").style.display = "none";
 }
 </script>
@@ -143,9 +147,13 @@ if (now >= closeDate) {
 
 ## What's Changing for 2026? <a href="#whats-changing" style="text-decoration:none;">🔗</a> {id$whats-changing}
 
+- The "Best Gameplay Modchart" category has been removed this year. We will still take submissions next year, however, this year it has been combined with submissions for "Modded Map of the Year".
+
+- The "Vanilla+" category has been combined into a single "Vanilla".
+
 - "Best High-Tech Map" and "Best Low-Tech Map" have been combined into a single "Best Tech Map"
 
-- 🆕 "Best Extreme Map" category with the following description: "It's not really Beat Saber if it doesn't hurt. And what's better than a map that hurts your brain at the same time that it hurts your arms? Extreme maps feature high speed AND high complexity patterns, testing speed and tech playing skills at the highest level alike, but still abide by conventional mapping standards to keep things as smooth as possible."
+- New "Best Extreme Map" category with the following description: "It's not really Beat Saber if it doesn't hurt. And what's better than a map that hurts your brain at the same time that it hurts your arms? Extreme maps feature high speed AND high complexity patterns, testing speed and tech playing skills at the highest level alike, but still abide by conventional mapping standards to keep things as smooth as possible."
 
 > **The BeastSaber Mapping Awards relies on community donations to provide awards for community winners! If you want to help provide a steady form of support for The Beasties, please consider visiting our [**Patreon**](https://www.patreon.com/BeastSaberNews) and contributing to any tier! All contributions are appreciated!** ❤️
 
@@ -196,13 +204,9 @@ _\*Any categories that do not receive at least five qualified nominees will not 
 
 > Lighting nominations only have one “funnel” on the form. The Beasties team will separate maps into the right categories based on their construction.
 
-- **Best Vanilla Lights**: The Best Vanilla Lights use ONLY base game V1 and V2 lighting mechanics and not only perfectly represent the music, but also add that ‘WOW’ factor when playing.
+- **Best Vanilla Lights**: The Best Vanilla Lights use ONLY base game lighting tools. These lightshows show that mods are not the end all, be all. They represent the music, but also add that ‘WOW’ factor when playing.
 
   Example Map: [M2U - Promise (feat. Sherie)](https://beatsaver.com/maps/47d2d)<br /><iframe class="iframe" loading="lazy" src="https://beatsaver.com/maps/47d2d/embed" width="600" height="145" style="border: none; border-radius: 4px;"></iframe>
-
-- **Best Vanilla+ Map**: This category highlights maps that make amazing use of the new enhanced V3 lighting system available when using the new Official Editor.
-
-  Example Map: [Laur - The Abyss of Despair (feat. Nakuru Aitsuki)](https://beatsaver.com/maps/4b27e)<br /><iframe class="iframe" loading="lazy" src="https://beatsaver.com/maps/4b27e/embed" width="600" height="145" style="border: none; border-radius: 4px;"></iframe>
 
 - **Best Chroma Lights**: The Best Chroma Lighting category is full of any and all light shows that might make you drop the Full Combo to marvel at the beauty in the background using RGB color, precise component control, and Light ID.
 

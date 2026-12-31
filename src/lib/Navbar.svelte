@@ -114,6 +114,10 @@
           dividerAfter: true,
         },
         {
+          name: '2026 Nominees',
+          href: '/posts/the-beasties-2026-nominees',
+        },
+        {
           name: '2025 Nominees',
           href: '/posts/the-beasties-2025-nominees',
         },
