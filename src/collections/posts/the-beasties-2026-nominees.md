@@ -24,6 +24,7 @@ Once you select a nominee, you can go back at anytime up until the voting closes
 
 Voting closes January 15, 2027 at 00:00 UTC so don’t wait to get your votes in.
 
+[Vote here!](https://saera.dev/beasties)
 
 > The Beasties provides **real** awards to winners. If you want to help provide a steady form of support for The Beasties, please consider visiting our [**Patreon**](https://www.patreon.com/BeastSaberNews) and contributing to any tier - or our [**Ko-fi**](https://ko-fi.com/beastsaber)! All contributions are appreciated! ❤️
 
@@ -55,7 +56,7 @@ Voting closes January 15, 2027 at 00:00 UTC so don’t wait to get your votes in
   5. MOTY = Modded Map of the Year & Map of the Year
 
 - Mapper/Lighter of the Year Showcases - **COMING SOON**
-  
+
   _If you've been nominated for Rookie Mapper OTY/Lighter OTY or Mapper OTY/Lighter OTY - please reach out to TheCzar1994 or RateGyro ASAP to let us know a map of yours to showcase!_
 
 <hr />
