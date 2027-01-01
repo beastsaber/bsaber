@@ -411,8 +411,6 @@ Voting closes January 15, 2027 at 00:00 UTC so don’t wait to get your votes in
 
 - [gloop](https://beatsaver.com/profile/208608)
 
-- [Hikaru_Neko](https://beatsaver.com/profile/383120)
-
 - [BigBear](https://beatsaver.com/profile/309206)
 
 **Lighter of the Year**:
